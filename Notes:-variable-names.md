@@ -1,6 +1,7 @@
-# Structure variable prefixes
-generic syntax: 
-`m_<Type><VarName>`
+# Variable prefixes
+
+class variable syntax: `m_<Type><VarName>`
+structure variable syntax: `<Type><VarName>`
 
 ## Basic Types
 * m_n = int
