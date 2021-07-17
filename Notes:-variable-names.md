@@ -1,22 +1,26 @@
 # Structure variable prefixes
-m_n = int
-m_un = unsigned int
-m_w = short?
-m_dw = unsigned long
-m_b = bool
-m_s = string
-m_a = array
-m_p = pointer
-m_m = map
-m_l = list
 
-m_an = array of ints
-m_adw = array of unsinged longs
-m_ap = array of pointers
-m_lp = list of pointers
+## Basic Types
+* m_n = int
+* m_un = unsigned int
+* m_w = short?
+* m_dw = unsigned long
+* m_b = bool
+* m_s = string
+* m_a = array
+* m_p = pointer
+* m_m = map
+* m_l = list
 
-m_lock = lock
-m_t = time or timedate ??
-m_rc = rect
-m_vec = point/2d vector
-m_pt = SECPOINT
+## Composite Types
+* m_an = array of ints
+* m_adw = array of unsinged longs
+* m_ap = array of pointers
+* m_lp = list of pointers
+
+## all other stuff
+* m_lock = lock
+* m_t = time or timedate ??
+* m_rc = rect
+* m_vec = point/2d vector
+* m_pt = SECPOINT
