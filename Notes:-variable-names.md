@@ -11,6 +11,7 @@
 * m_p = pointer
 * m_m = map
 * m_l = list
+* m_by = bytes
 
 ## Composite Types
 * m_an = array of ints
@@ -25,4 +26,4 @@
 * m_t = time or timedate ??
 * m_rc = rect
 * m_vec = 2d vector 
-* m_pt = SECPOINT //"secure" version of just point
+* m_pt = POINT/SECPOINT //"secure" version of just POINT
