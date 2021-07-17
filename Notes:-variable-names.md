@@ -16,11 +16,13 @@
 * m_an = array of ints
 * m_adw = array of unsinged longs
 * m_ap = array of pointers
+* m_aa = array of arrays
+* m_as = array of string
 * m_lp = list of pointers
 
 ## all other stuff
 * m_lock = lock
 * m_t = time or timedate ??
 * m_rc = rect
-* m_vec = point/2d vector
-* m_pt = SECPOINT
+* m_vec = 2d vector 
+* m_pt = SECPOINT //"secure" version of just point
