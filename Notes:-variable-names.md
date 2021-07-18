@@ -6,8 +6,8 @@
 ## Basic Types
 * m_n = int
 * m_un = unsigned int
-* m_w = short?
-* m_dw = unsigned long
+* m_w = unsigned short // WORD
+* m_dw = unsigned long // DWORD or DWORD_PTR 
 * m_b = bool
 * m_s = string
 * m_a = array
@@ -22,7 +22,7 @@
 * m_ap = array of pointers
 * m_aa = array of arrays
 * m_as = array of string
-* m_lp = list of pointers
+* m_lp = list of pointers // or LPVOID
 
 ## all other stuff
 * m_lock = lock
@@ -30,3 +30,6 @@
 * m_rc = rect
 * m_vec = 2d vector 
 * m_pt = POINT/SECPOINT //"secure" version of just POINT
+* m_h = handle
+* m_ctx = context 
+* m_ui = CUIToolTip
