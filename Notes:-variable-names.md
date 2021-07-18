@@ -15,6 +15,7 @@
 * m_m = map
 * m_l = list
 * m_by = bytes
+* m_us = ??
 
 ## Composite Types
 * m_an = array of ints
@@ -27,6 +28,7 @@
 ## all other stuff
 * m_lock = lock
 * m_t = time or timedate ??
+* m_dt = _SYSTEMTIME
 * m_rc = rect
 * m_vec = 2d vector 
 * m_pt = POINT/SECPOINT //"secure" version of just POINT
